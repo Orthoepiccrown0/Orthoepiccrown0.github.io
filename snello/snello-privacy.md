@@ -4,77 +4,76 @@ layout: default
 permalink: /snello/privacy
 ---
 
-**Privacy Policy**
+# Snello Privacy Policy
 
-This privacy policy is applicable to the Snello app (hereinafter referred to as "Application") for mobile devices, which was developed by Developer (hereinafter referred to as "Service Provider") as a Freemium service. This service is provided "AS IS".
+**Last updated: December 30, 2026**
 
-**What information does the Application obtain and how is it used?**  
-**User Provided Information**
+This policy explains how Snello, an Android photo and video compression app developed and operated by **Dmytro Zyatikov** (the developer and data controller), handles information. You can contact the developer at [dmitro98.98@gmail.com](mailto:dmitro98.98@gmail.com).
 
-The Application may collect information that you voluntarily provide while using the Application or when you contact the Service Provider. You do not need to sign in with Google to use the Application.
+## 1. Your photos and videos
 
-The Service Provider may also use the information you provided them to contact you from time to time to provide you with important information, required notices and marketing promotions.
+Snello processes your selected photos and videos on your device. It does not require an account or upload media to a compression server.
 
-**Automatically Collected Information**
+When you select a file, Snello accesses it to prepare previews, compress it and save the result. Compression history, settings, temporary working files and output files are managed on your device. Your choice of compression settings may preserve or remove metadata, including location metadata already present in a file. Snello does not request GPS location to perform compression.
 
-In addition, the Application may collect certain information automatically, including, but not limited to, the type of mobile device you use, your mobile devices unique device ID, the IP address of your mobile device, your mobile operating system, the type of mobile Internet browsers you use, and information about the way you use the Application.
+If you choose to share or open a file using another app, that app handles the file according to its own privacy practices. Files you export to your device may remain there after you uninstall Snello.
 
-**Does the Application collect precise real time location information of the device?**
+## 2. Usage analytics, diagnostics and remote configuration
 
-This Application does not gather precise information about the location of your mobile device.
+Although media processing happens locally, versions of Snello that use Firebase can transmit technical and usage information to Google. In versions configured for automatic telemetry, analytics and crash reporting may operate by default.
 
-This Application collects your device's location, which helps the Service Provider determine your approximate geographical location and make use of in below ways:
+- **Google Analytics for Firebase:** app usage and interactions (such as navigation, screens viewed and feature usage), installation or app-instance identifiers, device and app information, and approximate geographic information derived from IP addresses. Snello's custom analytics also include compression settings, media type, counts, file sizes, compression results, processing times and error categories. These help the developer understand usage and improve performance.
+- **Firebase Crashlytics:** crash reports, stack traces, technical information about the app and device, installation identifiers and related diagnostic or session information. These help identify stability problems and fix bugs.
+- **Firebase Remote Config:** installation identifiers and information such as app version, platform, device locale, country and time zone, used to retrieve and apply app configuration. Remote Config may communicate with Firebase even when usage analytics is disabled.
 
-*   Geolocation Services: The Service Provider utilizes location data to provide features such as personalized content, relevant recommendations, and location-based services.
-*   Analytics and Improvements: Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.
-*   Third-Party Services: Periodically, the Service Provider may transmit anonymized location data to external services. These services assist them in enhancing the Application and optimizing their offerings.
+Snello's custom analytics are designed to exclude the contents of photos and videos, filenames, file paths, file URIs and raw exception messages. The setting that indicates whether location metadata should be preserved is a true/false value, not geographic coordinates. Crash reporting can include technical details of unexpected failures.
 
-**Do third parties see and/or have access to information obtained by the Application?**
+Snello does not use GPS tracking or provide location-based recommendations. Advertising ID collection and advertising personalization signals are disabled in the app's telemetry configuration.
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+## 3. Information you provide voluntarily
 
-Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+If you email the developer for support, feedback or a privacy request, we receive your email address and any information you choose to provide. We use that information to respond to you and resolve the matter. Please avoid sending private media or other sensitive information unless it is necessary for your request.
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-*   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
-*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+## 4. Purposes and legal bases
 
-The Service Provider may disclose User Provided and Automatically Collected Information:
+We process information to provide the app's functions and respond to support requests, maintain and improve reliability, understand app usage, and retrieve configuration. Where applicable, providing the requested service or responding to your request may be necessary to perform a contract or take steps at your request. Protecting and troubleshooting the app may involve legitimate interests, subject to your rights and applicable law. Where consent is required for analytics or other optional data processing, it must be obtained separately; use of Snello or reading this policy does not itself constitute consent.
 
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
-*   with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.
+We may also process or disclose information when legally required or to protect rights and security.
 
-**What are my opt-out rights?**
+## 5. Third-party services and international processing
 
-You can halt all collection of information by the Application easily by uninstalling the Application. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+Google provides the Firebase services described above. Technical and usage data may be transmitted to and processed by Google to deliver those services. Google may process information in countries other than the country where you live, including outside the European Economic Area. For information about Google's processing, data protection terms and applicable transfer safeguards, see:
 
-**Data Retention Policy, Managing Your Information**
+- [Privacy and security in Firebase](https://firebase.google.com/support/privacy)
+- [Google Privacy Policy](https://policies.google.com/privacy)
+- [Google Analytics privacy and data controls](https://support.google.com/analytics/answer/9019185)
 
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. The Service Provider will retain Automatically Collected information for up to 24 months and thereafter may store it in aggregate. If you'd like the Service Provider to delete User Provided Data that you have provided via the Application, please contact them at dmitro98.98@gmail.com and we will respond in a reasonable time. Please note that some or all of the User Provided Data may be required in order for the Application to function properly.
+## 6. Retention and deletion
 
-**Children**
+Local settings and history remain on your device until removed through the app or Android's app data controls, as applicable. Removing Snello does not necessarily remove exported files that you saved outside the app's private storage.
 
-The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.
+Support correspondence is retained for as long as needed to respond, address related issues and meet applicable legal obligations. Analytics data retention depends on the configured Google Analytics property and the type of report; aggregate reports may be retained longer than user-level event data. See [Google Analytics data retention](https://support.google.com/analytics/answer/7667196).
 
-The Application does not address anyone under the age of 13\. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. In the case the Service Provider discover that a child under 13 has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider (dmitro98.98@gmail.com) so that they will be able to take the necessary actions.
+Google states that Firebase Crashlytics retains crash traces and associated identifiers for 90 days before beginning deletion from its systems. Firebase Remote Config retains installation identifiers until a deletion request is made; Google describes a removal period of up to 180 days following that request. See [Firebase retention information](https://firebase.google.com/support/privacy).
 
-**Security**
+You may contact the developer to request access to or deletion of personal data. Because Snello does not require an account, some telemetry is associated with installation identifiers rather than your name or email address; we may need sufficient information to locate the relevant data. Uninstalling the app stops further collection from that installation but does not automatically delete data already received.
 
-The Service Provider are concerned about safeguarding the confidentiality of your information. The Service Provider provide physical, electronic, and procedural safeguards to protect information we process and maintain. For example, we limit access to this information to authorized employees and contractors who need to know that information in order to operate, develop or improve their Application. Please be aware that, although we endeavor provide reasonable security for information we process and maintain, no security system can prevent all potential security breaches.
+## 7. Your choices and rights
 
-**Changes**
+You can control which photos or videos Snello accesses, change metadata preservation settings, remove local app data using Android settings and uninstall the app. Some released versions do not provide a separate in-app telemetry switch. If you have concerns about analytics or diagnostics, contact the developer.
 
-This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
+Depending on applicable law, you may have rights to access, correct, erase, restrict or object to the processing of your personal data, and to receive data in a portable form where applicable. You may withdraw any consent you have provided without affecting processing that took place before withdrawal. You may also lodge a complaint with your local data protection authority; in Italy, this is the [Garante per la protezione dei dati personali](https://www.garanteprivacy.it/).
 
-This privacy policy is effective as of 2026-09-22
+## 8. Children
 
-**Your Consent**
+Snello is not specifically directed at children. We do not knowingly solicit personal information from children. If you are a parent or guardian and believe that a child has provided personal information that should not have been collected, please contact the developer.
 
-By using the Application, you are giving your consent to the Service Provider processing of your information as set forth in this Privacy Policy now and as amended by us. "Processing,” means using cookies on a computer/hand held device or using or touching information in any way, including, but not limited to, collecting, storing, deleting, using, combining and disclosing information.
+## 9. Security
 
-**Contact us**
+Snello limits custom telemetry to technical and usage information. Firebase encrypts data in transit using HTTPS. No security method can guarantee absolute security.
 
-If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at dmitro98.98@gmail.com.
+## 10. Changes and contact
 
-* * *
+We may update this policy to reflect changes to Snello's features or data practices. The latest version and its update date will be available at this same address.
+
+For privacy questions or requests, email [dmitro98.98@gmail.com](mailto:dmitro98.98@gmail.com).
